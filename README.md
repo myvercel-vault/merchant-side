@@ -22,3 +22,15 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+
+## Supabase on Netlify
+
+The browser bundle intentionally includes the Supabase URL and publishable key, and
+`supabase/config.toml` contains the public project reference. Netlify's scanner
+excludes only the six environment variable names for these public values, including
+their `VITE_` aliases. All other variables remain subject to scanning.
+
+Use only a Supabase publishable key in `SUPABASE_PUBLISHABLE_KEY` and
+`VITE_SUPABASE_PUBLISHABLE_KEY`. Never put a secret or service-role key in those
+variables or any `VITE_` variable. Keep `SUPABASE_SERVICE_ROLE_KEY` server-only and
+out of the scanner exception. Local `.env` files are already ignored by Git.
