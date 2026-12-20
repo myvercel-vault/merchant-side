@@ -205,15 +205,15 @@ export default function LoginStepOne({ onContinue }: { onContinue: (merchantId: 
       </div>
 
       {found && phase === "merchant" && (
-      <MerchantCard
-         merchantId={merchantId.trim()}
-         onBack={reset}
-         onContinue={() => {
-         setError("");
-         setPhase("passkey");
-       }}
-      />
-
+  <MerchantCard
+    merchantId={merchantId.trim()}
+    onBack={reset}
+    onContinue={() => {
+      setError("");
+      setPhase("passkey");
+    }}
+  />
+)}
       {verified && (
         <div
           role="dialog"
