@@ -28,18 +28,17 @@ export const COMPANY = {
   maps: "https://maps.google.com/maps/place//data=!4m2!3m1!1s0x304ac5c47c1e91ed:0x865f1174ab57e5f7?entry=s&sa=X&ved=2ahUKEwiGg9XRkc6XAxWf1DgGHTGcAosQ4kB6BAgEEAA&hl=en",
 };
 
-export const PRODUCT_RECORD = {
-  merchantId: "2000162100241",
-  name: "DUITJOM",
-  product: "DUITJOM WEBSITE",
-  applicationNo: "DJ 30021169",
-  startDate: "16.10.2026",
-  endDate: "22.10.2026",
-  latestTransaction: "23.10.2026",
-  latestAmount: "RM 600.00",
-  recordStatus: "On Going",
-  applicationSite: "https://www.duitjom.com",
-  repaymentSite: "https://www.duitjom.my",
+export const MERCHANT_DETAILS = {
+  "2000162100241": {
+    name: "DUITJOM",
+    product: "DUITJOM WEBSITE",
+    applicationSite: "https://www.duitjom.com",
+  },
+  "825538292000": {
+    name: "R-Cash",
+    product: "R-Cash / Finance",
+    applicationSite: "https://www.r-cash.my",
+  },
 };
 
 export const PROFILE_COMPANY = {
