@@ -1,7 +1,18 @@
 import { Building2, Globe, MapPin, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { COMPANY, PRODUCT_RECORD } from "@/lib/portal-data";
+import { MERCHANT_DETAILS, COMPANY } from "@/lib/portal-data";
 
+export default function MerchantCard({
+  merchantId,
+  onBack,
+  onContinue,
+}: {
+  merchantId: string;
+  onBack: () => void;
+  onContinue: () => void;
+}) {
+  const merchant = MERCHANT_DETAILS[merchantId];
 export default function MerchantCard({
   onBack,
   onContinue,
